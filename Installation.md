@@ -9,7 +9,7 @@
 - `adb` from [Android SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools)
 - From the release: `recovery.tar` and `lineage-24.0-<date>-UNOFFICIAL-a14.zip`
 
-`recovery.tar` contains the LineageOS Recovery (`recovery.img`) and a vbmeta image with verification disabled (`vbmeta.img`), the same one shipped with [langsdorffkernel](https://github.com/clangsdorff/langsdorffkernel). The stock vbmeta does not accept a custom recovery. The ROM zip writes its own signed vbmeta during installation.
+`recovery.tar` contains the LineageOS Recovery and a disabled vbmeta.
 
 The bootloader binary version does not matter.
 
@@ -38,8 +38,6 @@ adb sideload lineage-24.0-<date>-UNOFFICIAL-a14.zip
 4. When it finishes, select Reboot system now.
 
 The first boot takes a few minutes. GApps (MindTheGapps) are already included, do not flash a separate GApps package.
-
-The update zip writes `boot`, `init_boot`, `vendor_boot`, `dtbo`, `vbmeta` and the dynamic partitions inside `super`.
 
 ## Updating
 1. Reboot to recovery from the power menu (Restart > Recovery).
