@@ -9,6 +9,8 @@
 - `adb` from [Android SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools)
 - From the release: `recovery.tar` and `lineage-24.0-<date>-UNOFFICIAL-a14.zip`
 
+`recovery.tar` contains the LineageOS Recovery (`recovery.img`) and a vbmeta image with verification disabled (`vbmeta.img`), the same one shipped with [langsdorffkernel](https://github.com/clangsdorff/langsdorffkernel). The stock vbmeta does not accept a custom recovery. The ROM zip writes its own signed vbmeta during installation.
+
 The bootloader binary version does not matter.
 
 ## Unlocking the bootloader
@@ -20,7 +22,7 @@ The bootloader binary version does not matter.
 
 ## Flashing the recovery
 1. Enter Download mode again (step 3 above).
-2. Open Odin, put `recovery.tar` in the AP slot.
+2. Open Odin, put `recovery.tar` in the AP slot. It flashes `recovery` and `vbmeta`.
 3. In Options, untick Auto Reboot. Press Start.
 4. When Odin shows PASS, hold Volume Down + Power until the screen turns off, then immediately hold Volume Up + Power with the USB cable plugged in. Release when the LineageOS Recovery screen shows up.
 
