@@ -1,0 +1,8 @@
+# Credits
+
+- [LineageOS](https://github.com/LineageOS) for the ROM, `android_device_samsung_s5e9925-common` (base for the GKI layout), `hardware/samsung`, `slsi-linaro` and `extract-utils`
+- [samsungexynos850](https://github.com/samsungexynos850) for `android_device_samsung_a21s-common`, the Exynos 850 reference tree
+- [MindTheGapps](https://gitlab.com/MindTheGapps) for GApps
+- [tejas101k](https://gitlab.com/tejas101k) for the kernel clang prebuilt
+- fukiame for the `vendor_lineage` patches
+- Chara for the SystemUI public volume patch
