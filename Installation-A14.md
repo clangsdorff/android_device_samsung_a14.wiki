@@ -11,7 +11,7 @@
 - A14 [bootloader unlocked](Unlocking-the-Bootloader)
 
 ## Download
-Open the A14 releases: **https://github.com/clangsdorff/ota/blob/main/download/a14.md**
+Open the A14 download page: **https://github.com/clangsdorff/ota/blob/main/download/a14.md**
 
 That page always has only the latest build. Download these two files from it:
 - `lineage-a14-recovery.tar.md5` (LineageOS Recovery and a disabled vbmeta, nothing else is needed)
