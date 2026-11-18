@@ -23,7 +23,7 @@ Check that both names have `a13` in them.
 ## 1. Patched vbmeta
 The A13 needs **a stock vbmeta with verification turned off** (a "stock patched vbmeta"). A generic disabled vbmeta or "vbmeta disabler" image (made with `--flags 3`) does not flash on the A13, and no vbmeta comes with the recovery.
 
-**Already have one?** If you already flashed a stock patched vbmeta for your current firmware (for example for UN1CA or another custom ROM), or someone in the group shared one for your exact build number, use it and go to [step 2](#2-flash-the-recovery).
+**Already have one?** If you already flashed a stock patched vbmeta for your current firmware (for example for a One UI port ROM or any other custom ROM), or someone in the group shared one for your exact build number, use it and go to [step 2](#2-flash-the-recovery).
 
 **Dont have one?** Make it once:
 1. On One UI, open Settings > About phone > Software information and write down the **Build number**.
