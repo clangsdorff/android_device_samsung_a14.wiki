@@ -7,10 +7,10 @@ Check it first: Settings > About phone > Model number (on One UI). The model num
 
 | Model number | Phone | Your guide |
 |---|---|---|
-| **SM-A145F** | Galaxy A14 4G | **[Installation (A14)](Installation-A14)** |
-| **SM-A135F** | Galaxy A13 | **[Installation (A13)](Installation-A13)** |
+| **SM-A145F**, **SM-A145M** | Galaxy A14 4G | **[Installation (A14)](Installation-A14)** |
+| **SM-A135F**, **SM-A135M** | Galaxy A13 | **[Installation (A13)](Installation-A13)** |
 
-Any other model number (A145M, A145P, A146, A135M, A137F...) is **not supported**. Do not flash anything.
+Any other model number (A145R, A145P, A146x, A137x...) is **not supported**. Do not flash anything.
 
 **A14 files are only for the A14, A13 files are only for the A13. Every file name has `a14` or `a13` in it. Check it before you flash.** Flashing the wrong one does not boot.
 

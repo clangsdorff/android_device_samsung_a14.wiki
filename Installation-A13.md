@@ -1,6 +1,6 @@
-# Installation (Galaxy A13, SM-A135F)
+# Installation (Galaxy A13, SM-A135F / SM-A135M)
 
-**Only for SM-A135F. A14 users: go to [Installation (A14)](Installation-A14).**
+**Only for SM-A135F / SM-A135M. A14 users: go to [Installation (A14)](Installation-A14).**
 
 **This wipes all data on the phone, including internal storage. Back up first.**
 
@@ -25,7 +25,7 @@ Check that both names have `a13` in them.
 The A13 needs **your own stock vbmeta with verification turned off**. A generic disabled vbmeta (made with `--flags 3`) does not flash on the A13, and no vbmeta comes with the recovery. You make it once from the stock firmware.
 
 1. On One UI, open Settings > About phone > Software information and write down the **Build number** (for example `A135FXXSAEXX1`, yours is different).
-2. Download the stock firmware with exactly that build number for SM-A135F, from [samfw.com](https://samfw.com) or with [Bifrost](https://github.com/zacharee/SamloaderKotlin). Extract the firmware zip.
+2. Download the stock firmware with exactly that build number for SM-A135F / SM-A135M, from [samfw.com](https://samfw.com) or with [Bifrost](https://github.com/zacharee/SamloaderKotlin). Extract the firmware zip.
 3. Open the `AP_...tar.md5` file with 7-Zip (right click > 7-Zip > Open archive) and copy `vbmeta.img.lz4` out of it to a folder. If it is not in AP, look in `BL_...tar.md5`.
 4. Put `lz4.exe` in the same folder, open a terminal there and run:
 ```
@@ -82,4 +82,4 @@ Everything on [Features](Features) works on the A13 too, except:
 See [Updating](Updating). You never need to repeat this page for updates.
 
 ## Going back to stock
-Flash a full stock firmware for SM-A135F with Odin (BL, AP, CP, CSC, not HOME_CSC).
+Flash a full stock firmware for SM-A135F / SM-A135M with Odin (BL, AP, CP, CSC, not HOME_CSC).

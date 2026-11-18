@@ -1,6 +1,6 @@
-# Installation (Galaxy A14 4G, SM-A145F)
+# Installation (Galaxy A14 4G, SM-A145F / SM-A145M)
 
-**Only for SM-A145F. A13 users: go to [Installation (A13)](Installation-A13).**
+**Only for SM-A145F / SM-A145M. A13 users: go to [Installation (A13)](Installation-A13).**
 
 **This wipes all data on the phone, including internal storage. Back up first.**
 
@@ -52,4 +52,4 @@ The first boot takes up to 10 minutes. GApps are already included, do not flash 
 See [Updating](Updating). You never need to repeat this page for updates.
 
 ## Going back to stock
-Flash a full stock firmware for SM-A145F with Odin (BL, AP, CP, CSC, not HOME_CSC).
+Flash a full stock firmware for SM-A145F / SM-A145M with Odin (BL, AP, CP, CSC, not HOME_CSC).
