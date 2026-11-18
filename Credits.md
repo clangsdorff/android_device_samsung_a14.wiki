@@ -6,3 +6,4 @@
 - [tejas101k](https://gitlab.com/tejas101k) for the kernel clang prebuilt
 - fukiame for the `vendor_lineage` patches
 - Chara for the SystemUI public volume patch
+- [WessellUrdata](https://github.com/WessellUrdata/vbmeta-disable-verification) and [libxzr](https://github.com/libxzr/vbmeta-disable-verification) for the vbmeta patch script
