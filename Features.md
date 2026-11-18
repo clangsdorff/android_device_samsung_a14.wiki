@@ -12,7 +12,7 @@ Everything here is added on top of LineageOS, on the A14 and the A13. A13 differ
 50 MP photos, 60 fps video and macro mode in the camera app. See [Camera](Camera).
 
 ## Calls
-- VoLTE, VoWiFi and video calling, with extra settings for many carriers.
+- VoLTE and VoWiFi, with extra settings for many carriers.
 - If a VoLTE call fails, it is redialed over 2G/3G automatically instead of ending.
 - Bluetooth headsets and car kits have call audio.
 - Contacts can be copied to the SIM, and SIM contacts can be edited.
