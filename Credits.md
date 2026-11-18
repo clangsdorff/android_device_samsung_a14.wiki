@@ -16,7 +16,7 @@ Thanks to everyone who tested the builds and sent logs.
 - Catty
 - @floridain
 
-**Galaxy A13 4G**
+**Galaxy A13 4G** (from the [Galaxy A13 4G community](https://t.me/SamsungGalaxyA135))
 - @rnd3913
 - @zinonam1209
 
