@@ -27,4 +27,7 @@ Any other model number (A145R, A145P, A146x, A137x...) is **not supported**. Do 
 - [Credits](Credits)
 
 ## Join / Follow
-- Telegram: https://t.me/a14stuffs
+- Telegram: https://t.me/a14stuffs (support for both phones)
+- Galaxy A13 4G community: https://t.me/SamsungGalaxyA135
+
+For issues with this ROM, A13 users also ask in https://t.me/a14stuffs.
