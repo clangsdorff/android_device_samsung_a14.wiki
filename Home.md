@@ -1,14 +1,29 @@
-# LineageOS 24.0 for Samsung Galaxy A14 4G (SM-A145F) and Galaxy A13 (SM-A135F)
+# LineageOS 24.0 for Samsung Galaxy A14 4G and Galaxy A13
 
-Unofficial LineageOS 24.0 (Android 17) for the Galaxy A14 4G and Galaxy A13, with GApps included. Both builds are stable, ship with LineageOS Recovery and get OTA updates from the built-in Updater.
+Unofficial LineageOS 24.0 (Android 17) with GApps included. Stable on both phones, with LineageOS Recovery and OTA updates.
 
-- [Installation](Installation)
+## Which phone do you have?
+Check it first: Settings > About phone > Model number (on One UI). The model number is also on the box.
+
+| Model number | Phone | Your guide |
+|---|---|---|
+| **SM-A145F** | Galaxy A14 4G | **[Installation (A14)](Installation-A14)** |
+| **SM-A135F** | Galaxy A13 | **[Installation (A13)](Installation-A13)** |
+
+Any other model number (A145M, A145P, A146, A135M, A137F...) is **not supported**. Do not flash anything.
+
+**A14 files are only for the A14, A13 files are only for the A13. Every file name has `a14` or `a13` in it. Check it before you flash.** Flashing the wrong one does not boot.
+
+## Pages
+- [Unlocking the bootloader](Unlocking-the-Bootloader)
+- [Installation (A14)](Installation-A14)
+- [Installation (A13)](Installation-A13)
+- [Updating](Updating)
 - [Features](Features)
 - [Camera](Camera)
 - [ROM settings](ROM-Settings)
 - [Play Integrity](Play-Integrity)
 - [Reporting issues](Reporting-Issues)
-- [Galaxy A13](Galaxy-A13)
 - [Credits](Credits)
 
 ## Join / Follow

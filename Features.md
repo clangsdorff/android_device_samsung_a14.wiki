@@ -1,6 +1,6 @@
 # Features
 
-Everything here is added on top of LineageOS for this device.
+Everything here is added on top of LineageOS, on the A14 and the A13. A13 differences are on [Installation (A13)](Installation-A13#a13-differences).
 
 ## Display
 - **Outdoor mode:** Settings > Display > Outdoor mode. Makes the screen brighter in direct sunlight.
