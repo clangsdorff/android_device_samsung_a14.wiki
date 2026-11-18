@@ -33,7 +33,7 @@ Check that both names have `a14` in them. Do not extract them.
 1. In the recovery, select **Factory reset** > **Format data/factory reset**, confirm.
 2. Go back to the main menu.
 
-Use Volume keys to move and Power to select.
+Touch works in the recovery. Volume keys and Power work too.
 
 ## 3. Install the ROM
 1. Select **Apply update** > **Apply from ADB**.
