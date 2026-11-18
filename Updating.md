@@ -3,6 +3,8 @@
 Same on the A14 and the A13. No format is needed between builds.
 
 ## OTA (recommended)
+**OTA updates only work with the LineageOS Recovery installed.** If you have TWRP, OrangeFox or any other recovery, the phone reboots into that recovery and nothing gets installed. Flash the LineageOS Recovery from the download page of your phone first ([A14](https://github.com/clangsdorff/ota/blob/main/download/a14.md), [A13](https://github.com/clangsdorff/ota/blob/main/download/a13.md)).
+
 1. Settings > System > Updater.
 2. Tap the refresh button, then **Download** and **Install** on the new build.
 3. The phone reboots to the recovery, installs the update and boots back by itself.
