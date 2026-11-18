@@ -4,8 +4,8 @@
 - [samsungexynos850](https://github.com/samsungexynos850) for `android_device_samsung_a21s-common`, the Exynos 850 reference tree
 - [MindTheGapps](https://gitlab.com/MindTheGapps) for GApps
 - [tejas101k](https://gitlab.com/tejas101k) for the kernel clang prebuilt
-- fukiame for the `vendor_lineage` patches
-- Chara for the SystemUI public volume patch
+- [fukiame](https://github.com/fukiame) for the `vendor_lineage` patches
+- [Chara](https://github.com/diverselightchara) for the SystemUI patch that stops the SD card notification from showing again on every boot
 - [WessellUrdata](https://github.com/WessellUrdata/vbmeta-disable-verification) and [libxzr](https://github.com/libxzr/vbmeta-disable-verification) for the vbmeta patch script
 
 ## Testers
@@ -20,4 +20,4 @@ Thanks to everyone who tested the builds and sent logs.
 - @rnd3913
 - @zinonam1209
 
-And everyone in the [Telegram group](https://t.me/a14stuffs) who tested and reported issues. If you tested and are missing here, tell us in the group.
+And everyone in the [a14stuffs](https://t.me/a14stuffs) and [Galaxy A13 4G community](https://t.me/SamsungGalaxyA135) groups who tested and reported issues. If you tested and are missing here, tell us in the group.
