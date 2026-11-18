@@ -1,4 +1,4 @@
-# Installation (Galaxy A13, SM-A135F / SM-A135M)
+# Installation (Galaxy A13 4G, SM-A135F / SM-A135M)
 
 **Only for SM-A135F / SM-A135M. A14 users: go to [Installation (A14)](Installation-A14).**
 

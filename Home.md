@@ -1,4 +1,4 @@
-# LineageOS 24.0 for Samsung Galaxy A14 4G and Galaxy A13
+# LineageOS 24.0 for Samsung Galaxy A14 4G and Galaxy A13 4G
 
 Unofficial LineageOS 24.0 (Android 17) with GApps included. Stable on both phones, with LineageOS Recovery and OTA updates.
 
