@@ -8,7 +8,7 @@ Check it first: Settings > About phone > Model number (on One UI). The model num
 | Model number | Phone | Your guide |
 |---|---|---|
 | **SM-A145F**, **SM-A145M** | Galaxy A14 4G | **[Installation (A14)](Installation-A14)** |
-| **SM-A135F**, **SM-A135M** | Galaxy A13 | **[Installation (A13)](Installation-A13)** |
+| **SM-A135F**, **SM-A135M** | Galaxy A13 4G | **[Installation (A13)](Installation-A13)** |
 
 Any other model number (A145R, A145P, A146x, A137x...) is **not supported**. Do not flash anything.
 
