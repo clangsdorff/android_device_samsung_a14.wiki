@@ -13,9 +13,9 @@
 - [7-Zip](https://www.7-zip.org), [lz4 for Windows](https://github.com/lz4/lz4/releases) (`lz4_win64_*.zip`) and the hex editor [HxD](https://mh-nexus.de/en/hxd/)
 
 ## Download
-Open the A13 releases: **https://github.com/clangsdorff/ota/releases?q=a13-&expanded=true**
+Open the A13 releases: **https://github.com/clangsdorff/ota/blob/main/download/a13.md**
 
-Take the newest release that starts with `a13-`. Download these two files from it:
+That page always has only the latest build. Download these two files from it:
 - `lineage-a13-recovery.tar.md5` (LineageOS Recovery)
 - `lineage-24.0-<date>-UNOFFICIAL-a13.zip`
 

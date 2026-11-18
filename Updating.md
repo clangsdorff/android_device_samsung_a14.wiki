@@ -11,8 +11,8 @@ The Updater only shows builds for your phone. When an incremental package exists
 
 ## Manual
 1. Download the new zip for **your** phone:
-   - A14: https://github.com/clangsdorff/ota/releases?q=a14-&expanded=true
-   - A13: https://github.com/clangsdorff/ota/releases?q=a13-&expanded=true
+   - A14: https://github.com/clangsdorff/ota/blob/main/download/a14.md
+   - A13: https://github.com/clangsdorff/ota/blob/main/download/a13.md
 2. Power menu > Restart > Recovery.
 3. **Apply update** > **Apply from ADB**, then on the PC:
 ```
