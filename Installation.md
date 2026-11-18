@@ -40,9 +40,19 @@ adb sideload lineage-24.0-<date>-UNOFFICIAL-a14.zip
 The first boot takes a few minutes. GApps (MindTheGapps) are already included, do not flash a separate GApps package.
 
 ## Updating
+### OTA
+1. Settings > System > Updater.
+2. Tap the refresh button, then Download and Install on the new build.
+3. The phone reboots to the recovery, installs the update and boots back to the system.
+
+When an incremental package exists for your current build, only the changes are downloaded. Otherwise the full zip is downloaded.
+
+### Manual
 1. Reboot to recovery from the power menu (Restart > Recovery).
 2. Apply update > Apply from ADB, then `adb sideload` the new zip.
-3. Reboot system now. No format is needed between builds of the same version.
+3. Reboot system now.
+
+No format is needed between builds of the same version.
 
 ## Going back to stock
 Flash a full stock firmware with Odin (BL, AP, CP, CSC, not HOME_CSC).
