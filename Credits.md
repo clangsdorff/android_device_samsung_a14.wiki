@@ -7,3 +7,17 @@
 - fukiame for the `vendor_lineage` patches
 - Chara for the SystemUI public volume patch
 - [WessellUrdata](https://github.com/WessellUrdata/vbmeta-disable-verification) and [libxzr](https://github.com/libxzr/vbmeta-disable-verification) for the vbmeta patch script
+
+## Testers
+Thanks to everyone who tested the builds and sent logs.
+
+**Galaxy A14 4G**
+- cLangsdorff
+- Catty
+- @floridain
+
+**Galaxy A13 4G**
+- @rnd3913
+- @zinonam1209
+
+And everyone in the [Telegram group](https://t.me/a14stuffs) who tested and reported issues. If you tested and are missing here, tell us in the group.
